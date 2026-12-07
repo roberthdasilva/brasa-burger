@@ -2173,3 +2173,13 @@ footer {
     transform: none;
   }
 }
+
+/* Reading sizes: full body copy stays at 16px; compact metadata stays secondary. */
+.hero-copy>p,.product-body>p,.about-copy p,.visit-grid p,.section-heading>p,.detail-copy>p,.summary-panel>p,.empty-cart p{font-size:1rem;line-height:1.65}
+.btn,.main-nav,.header-cart,.add-button,.category-tabs button,.field>span,.extra-row,.extra-row strong,.totals>div{font-size:.875rem}
+.eyebrow,.hero-eyebrow,.product-category,.product-badge,.menu-meta p,.menu-note,.menu-footnote,.photo-tag,.footer-bottom p,.demo-caption,.field small,.pickup-info small{font-size:.75rem}
+.fulfillment-options strong,.cart-item-copy>p,.cart-item-copy ul,.pickup-info p{font-size:.875rem}
+.fulfillment-options small,.visit-grid small,.hero-caption>span,.hero-actions>span{font-size:.75rem}
+.summary-panel .order-summary{font-size:1rem}
+@media(max-width:600px){.hero{min-height:845px}.hero-inner{min-height:748px}.hero-photo{top:315px}.hero-copy>p{max-width:310px;font-size:.95rem}.hero-eyebrow{font-size:.65rem}.product-body>p{font-size:1rem}.product-category,.product-badge{font-size:.75rem}.header-cart{font-size:.8rem}.category-tabs button{font-size:.8rem}.hero-actions>span{font-size:.65rem}.extra-row,.extra-row strong{font-size:.85rem}.summary-buttons .btn{font-size:.85rem}.cart-item-copy ul{font-size:.78rem}.cart-item-copy>p{font-size:.8rem}.cart-item-bottom{gap:8px}.fulfillment-options strong{font-size:.8rem}.fulfillment-options small{font-size:.73rem}.product-actions .btn{font-size:.8rem}}
+@media(max-width:359px){.hero{min-height:865px}.hero-inner{min-height:768px}.hero-copy>p{font-size:.93rem}.hero-eyebrow{font-size:.6rem}.extra-row strong{font-size:.8rem}}
